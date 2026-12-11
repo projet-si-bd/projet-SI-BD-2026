@@ -3,7 +3,7 @@
 
 Les membres de l'équipe :
 
-Ines El Alaoui
-Ghizlane Saadani Hassani
-Hind Fahim
-Niama Khadim
+Ines El Alaoui |
+Ghizlane Saadani Hassani |
+Hind Fahim |
+Niama Khadim |
